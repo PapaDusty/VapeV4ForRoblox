@@ -99,7 +99,7 @@ shared.vape = vape
 if not shared.VapeIndependent then
 	loadstring(downloadFile('vapev4/games/universal.lua'), 'universal')()
 	local gameScript
-	for _, folder in {'vapev4/games', 'vapev4/games/bedwars'} do
+	for _, folder in {'vapev4/games', 'vapev4/games/bedwars', 'vapev4/games/arsenal'} do
 		if isfile(folder..'/'..game.PlaceId..'.lua') then
 			gameScript = folder..'/'..game.PlaceId..'.lua'
 			break
@@ -108,7 +108,7 @@ if not shared.VapeIndependent then
 	if gameScript then
 		loadstring(readfile(gameScript), tostring(game.PlaceId))(...)
 	elseif not shared.VapeDeveloper then
-		for _, folder in {'games', 'games/bedwars'} do
+		for _, folder in {'games', 'games/bedwars', 'games/arsenal'} do
 			local suc, res = pcall(function()
 				return game:HttpGet('https://raw.githubusercontent.com/PapaDusty/VapeV4ForRoblox/'..readfile('vapev4/profiles/commit.txt')..'/'..folder..'/'..game.PlaceId..'.lua', true)
 			end)
