@@ -26,6 +26,10 @@ local function getChar()
     return char, hum, hum ~= nil and hum.Health > 0
 end
 
+for _, v in {'AntiRagdoll', 'TriggerBot', 'SilentAim', 'AutoRejoin', 'Rejoin', 'Disabler', 'Timer', 'ServerHop', 'MouseTP', 'MurderMystery', 'Swim', 'SpinBot', 'Phase', 'PlayerModel', 'Blink', 'GamingChair', 'SafeWalk', 'XRay', 'Parkour'} do
+	vape:Remove(v)
+end
+
 local settings = {
     aimTargetPlayers = true,
     aimWall = true,
