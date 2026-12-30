@@ -34,7 +34,7 @@ local function wipeFolder(path)
 	end
 end
 
-for _, folder in {'vapev4', 'vapev4/games', 'vapev4/games/bedwars', 'vapev4/profiles', 'vapev4/assets', 'vapev4/libraries', 'vapev4/guis'} do
+for _, folder in {'vapev4', 'vapev4/games', 'vapev4/games/bedwars', 'vapev4/games/arsenal', 'vapev4/profiles', 'vapev4/assets', 'vapev4/libraries', 'vapev4/guis'} do
 	if not isfolder(folder) then
 		makefolder(folder)
 	end
